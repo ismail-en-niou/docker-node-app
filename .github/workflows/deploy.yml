@@ -11,8 +11,9 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
-      - name: Copy project to server via SSH and deploy with Docker Compose
+        uses: actions/checkout@v4
+
+      - name: Deploy via SSH and Docker Compose
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.EC2_HOST }}
